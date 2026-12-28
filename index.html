@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Горная пасека Сергея — пчелиные матки, ст. Курджипская</title>
+<meta name="description" content="Семейная пасека в предгорьях Адыгеи: пчелиные матки F1 (карника, карпатка, бакфаст, кардован, итальянка). Три поколения пчеловодов, горный облёт маток.">
+<style>
+:root { --honey:#e8a213; --honey-d:#b97e0a; --dark:#241a06; --cream:#fdf6e7; --ink:#2b2418; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:Georgia,'Times New Roman',serif; color:var(--ink); background:var(--cream); line-height:1.65; }
+.wrap { max-width:1000px; margin:0 auto; padding:0 20px; }
+header.hero { position:relative; min-height:88vh; display:flex; align-items:center; background:#1a1206; }
+.hero-bg { position:absolute; inset:0; background:url("images/photo_00.jpg") center/cover no-repeat; opacity:.85; }
+.hero-tint { position:absolute; inset:0; background:linear-gradient(180deg,rgba(20,13,2,.55) 0%,rgba(20,13,2,.35) 45%,rgba(20,13,2,.88) 100%); }
+.hero-in { position:relative; z-index:2; width:100%; padding:60px 20px 90px; color:#fff; text-align:center; }
+.hero-in h1 { font-size:clamp(2rem,6vw,3.6rem); letter-spacing:.04em; text-shadow:0 2px 14px rgba(0,0,0,.55); }
+.hero-in p.sub { font-size:clamp(1.05rem,2.6vw,1.4rem); margin-top:14px; opacity:.95; }
+.pills { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:28px; }
+.pill { background:rgba(232,162,19,.92); color:#241a06; font-family:Arial,Helvetica,sans-serif; font-size:.82rem; font-weight:700; padding:8px 16px; border-radius:999px; }
+.btn-call { display:inline-block; margin-top:30px; background:var(--honey); color:#241a06; font-family:Arial,sans-serif; font-weight:700; font-size:1.05rem; padding:14px 34px; border-radius:999px; text-decoration:none; box-shadow:0 6px 20px rgba(0,0,0,.4); }
+.btn-call:hover { background:#ffc63d; }
+nav.mainnav { position:sticky; top:0; z-index:50; background:rgba(36,26,6,.96); backdrop-filter:blur(4px); }
+nav.mainnav .wrap { display:flex; flex-wrap:wrap; gap:4px 18px; padding:10px 20px; }
+nav.mainnav a { color:#f4e3bd; font-family:Arial,sans-serif; font-size:.88rem; text-decoration:none; padding:6px 4px; border-bottom:2px solid transparent; }
+nav.mainnav a:hover { color:#ffd97a; border-color:var(--honey); }
+section { padding:64px 0; }
+section:nth-of-type(even) { background:#f6ead0; }
+h2 { font-size:clamp(1.5rem,4vw,2.2rem); color:var(--dark); margin-bottom:8px; }
+h2::after { content:""; display:block; width:70px; height:4px; background:var(--honey); border-radius:2px; margin-top:10px; }
+.lead { font-size:1.08rem; margin-top:16px; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+.two img { width:100%; border-radius:14px; box-shadow:0 8px 26px rgba(60,40,0,.18); }
+@media(max-width:760px) { .two { grid-template-columns:1fr; } }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; margin-top:30px; }
+.card { background:#fff; border-radius:14px; padding:24px 22px; box-shadow:0 4px 18px rgba(60,40,0,.1); border-top:5px solid var(--honey); }
+.card h3 { color:var(--dark); margin-bottom:8px; font-size:1.15rem; }
+.card p { font-size:.95rem; }
+.card .plus { color:#3f6b25; font-weight:bold; }
+.card .minus { color:#9c3b12; font-weight:bold; }
+.steps { margin-top:30px; }
+.step { display:flex; gap:18px; margin-bottom:26px; align-items:flex-start; }
+.hexnum { flex:0 0 auto; width:46px; height:52px; background:var(--honey); clip-path:polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%); color:#241a06; font-family:Arial,sans-serif; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:1.2rem; }
+.step h3 { color:var(--dark); font-size:1.1rem; }
+.step p { font-size:.97rem; }
+.scheme { background:#fff; border:2px dashed var(--honey); border-radius:14px; padding:22px; text-align:center; font-family:Arial,sans-serif; font-size:1.05rem; margin:24px 0; }
+.scheme b { color:var(--honey-d); }
+ol.rules li, ul.rules li { margin:10px 0 10px 20px; }
+.errgrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; margin-top:26px; }
+.err { background:#fff2ee; border-left:5px solid #c0451f; border-radius:10px; padding:16px 18px; font-size:.95rem; }
+.err b { color:#9c3b12; }
+.gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:28px; }
+.gallery img { width:100%; height:260px; object-fit:cover; border-radius:12px; box-shadow:0 6px 18px rgba(60,40,0,.18); transition:transform .25s; }
+.gallery img:hover { transform:scale(1.03); }
+details { background:#fff; border-radius:12px; padding:16px 20px; margin:12px 0; box-shadow:0 3px 12px rgba(60,40,0,.08); }
+details summary { cursor:pointer; font-weight:bold; font-family:Arial,sans-serif; color:var(--dark); }
+details p { margin-top:10px; font-size:.97rem; }
+footer { background:var(--dark); color:#f4e3bd; padding:56px 0 40px; text-align:center; }
+footer .phone { display:block; font-size:1.7rem; color:#ffd97a; text-decoration:none; margin:14px 0 6px; font-weight:bold; }
+footer .place { opacity:.85; }
+.season { display:grid; grid-template-columns:repeat(auto-fit,minmax(90px,1fr)); gap:10px; margin-top:22px; }
+.mth { background:#fff; border-radius:10px; text-align:center; padding:12px 6px; font-family:Arial,sans-serif; font-size:.9rem; box-shadow:0 3px 10px rgba(60,40,0,.08); }
+.mth.hot { background:var(--honey); font-weight:700; }
+figure { margin:0; }
+figcaption { font-family:Arial,sans-serif; font-size:.85rem; color:#7a6647; text-align:center; margin-top:8px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-bg"></div><div class="hero-tint"></div>
+  <div class="hero-in">
+    <h1>Горная пасека Сергея</h1>
+    <p class="sub">Пчелиные матки и мёд из предгорий Адыгеи · ст. Курджипская</p>
+    <div class="pills">
+      <span class="pill">Три поколения пчеловодов</span>
+      <span class="pill">Горный облёт маток</span>
+      <span class="pill">Прививка от ИО и островных маток</span>
+      <span class="pill">Плодные матки F1</span>
+    </div>
+    <a class="btn-call" href="tel:+79891417960">☎ 8 (989) 141-79-60</a>
+  </div>
+</header>
+
+<nav class="mainnav"><div class="wrap">
+<a href="#family">Семья</a><a href="#queen">Матка</a><a href="#breeds">Породы</a><a href="#breeding">Вывод маток</a><a href="#f1">F1</a><a href="#transport">Перевозка</a><a href="#nasadka">Подсадка</a><a href="#errors">Ошибки</a><a href="#season">Сезон</a><a href="#gallery">Галерея</a><a href="#faq">FAQ</a><a href="#contacts">Контакты</a>
+</div></nav>
+
+<section id="family"><div class="wrap">
+<h2>Пасека — семейное дело</h2>
+<div class="two">
+  <div>
+    <p class="lead">С пчёлами я вырос: дед и отец учили меня с детства — держать рамку, смотреть расплод, слышать семью. То, что для многих наука, для нашей семьи — ремесло, переданное из поколения в поколение.</p>
+      </div>
+  <img src="images/photo_01.jpg" alt="Пчёлы на тёмных сотах" loading="lazy">
+</div>
+</div>
+<div class="two" style="margin-top:28px">
+  <figure><img src="images/new_paseka.jpg" alt="Пасека на цветущем лугу" loading="lazy"><figcaption>Пасека на лугу предгорий</figcaption></figure>
+  <figure><img src="images/new_beekeeper.jpg" alt="Пчеловод с рамкой медовых сот" loading="lazy"><figcaption>Работа с семьёй на пасеке</figcaption></figure>
+</div>
+</section>
+
+<section id="queen"><div class="wrap">
+<h2>Кто такая пчелиная матка</h2>
+<div class="two">
+  <img src="images/photo_02.jpg" alt="Пчелиная матка с меткой" loading="lazy">
+  <div>
+    <p class="lead">Матка — единственная полноценная самка в семье, её сердце. От её качества зависят сила, характер и медосбор всей семьи.</p>
+    <ul class="rules">
+      <li>Сеет до <b>1 500 яиц в сутки</b> в пик сезона</li>
+      <li>Живёт до <b>3–5 лет</b>, но пчеловоды меняют её раз в 1–2 года</li>
+      <li>Выделяет феромоны, которые держат семью единой</li>
+    </ul>
+    <p class="lead"><b>Пора менять матку,</b> если: посев «рваный» и разорванный, горбатый расплод в пчелиных ячейках, семья стала злобной, на медосборе заметно просела.</p>
+  </div>
+</div>
+</div></section>
+
+<section id="breeds"><div class="wrap">
+<h2>Породы маток на пасеке</h2>
+<div class="cards">
+  <div class="card"><h3>Карника</h3><p><span class="plus">Плюсы:</span> мирная, экономная зимой, рано идёт в развитие.</p></div>
+  <div class="card"><h3>Карпатка</h3><p><span class="plus">Плюсы:</span> ровный характер, мощный весенний рост, хороша на ранних медосборах.</p></div>
+  <div class="card"><h3>Бакфаст</h3><p><span class="plus">Плюсы:</span> рабочая и зимостойкая, малоройливая.</p></div>
+  <div class="card"><h3>Кардован</h3><p><span class="plus">Плюсы:</span> медовое направление, семья дольше держит пик силы.</p></div>
+  <div class="card"><h3>Итальянка</h3><p><span class="plus">Плюсы:</span> сильная яйценоскость и отличный медосбор.</p></div>
+</div>
+</div></section>
+
+<section id="breeding"><div class="wrap">
+<h2>Как мы выводим маток</h2>
+<div class="steps">
+  <div class="step"><div class="hexnum">1</div><div><h3>Семьи-родители</h3><p>Отбираем сильные семьи с нужными признаками: мирный характер, продуктивность, зимостойкость.</p></div></div>
+  <div class="step"><div class="hexnum">2</div><div><h3>Прививка личинок</h3><p>Прививочный материал — личинки от ИО-маток (инструментально осеменённых) и островных маток, приобретённых у проверенных матководов. Это гарантия чистоты линии.</p></div></div>
+  <div class="step"><div class="hexnum">3</div><div><h3>Семья-воспитательница</h3><p>Личинки откармливает сильная безматочная семья — маточники получаются крупными и полновесными.</p></div></div>
+  <div class="step"><div class="hexnum">4</div><div><h3>Горный облёт</h3><p>Молодые матки облетаются в предгорьях Адыгеи: свежий воздух, естественные ориентиры, трутни от проверенных семей.</p></div></div>
+  <div class="step"><div class="hexnum">5</div><div><h3>Нуклеусы и контроль</h3><p>Маток заселяем в нуклеусы, даём засеяться и смотрим качество засева. Матку отдаём только после проверки.</p></div></div>
+</div>
+</div></section>
+
+<section id="f1"><div class="wrap">
+<h2>Матки F1 — что это значит</h2>
+<div class="two">
+  <div>
+    <p class="lead"><b>F1 — первое поколение</b> от скрещивания двух пород: матка одной породы спаривается с трутнями другой. Такая матка объединяет силу обеих пород и отличается ровным характером.</p>
+    <p class="lead">На нашей пасеке выводим матки F1 из сочетаний: <b>Карника × Карпатка × Бакфаст</b> и <b>Итальянка (Курдский кардован × Лигустика)</b> — под задачу: мёд, зимостойкость или спокойный характер.</p>
+  </div>
+  <img src="images/photo_03.jpg" alt="Клеточки с плодными матками F1 с этикетками" loading="lazy">
+</div>
+<div class="scheme">Порода А <b>×</b> Порода Б <b>→</b> Матка F1 <b>→</b> ровные и сильные семьи</div>
+</div></section>
+
+<section id="transport"><div class="wrap">
+<h2>Как перевезти матку</h2>
+<div class="two">
+  <div><ol class="rules">
+    <li>Матка едет в клеточке с канди и свитой 5–10 пчёл</li>
+    <li>В пути — тень, 15–30 °C, без тряски</li>
+    <li>По прибытии — покой 2–3 часа, капля воды на сеточку</li>
+    <li>Подсадку проводим в первый же день после отдыха</li>
+    <li>Клеточку в пути не открываем</li>
+    <li>Пересылка — только в специальных маточных клеточках</li>
+  </ol></div>
+  <img src="images/photo_04.jpg" alt="Зелёные маточные клеточки с канди" loading="lazy">
+</div>
+</div></section>
+
+<section id="nasadka"><div class="wrap">
+<h2>Как подсадить матку в семью</h2>
+<div class="two">
+  <img src="images/photo_05.jpg" alt="Матка в клеточке с канди над рамкой" loading="lazy">
+  <div><ol class="rules">
+    <li>Снимаем старую матку</li>
+    <li>Даём семье осиротеть 2–6 часов</li>
+    <li>Срезаем все свищевые маточники</li>
+    <li>Ставим клеточку между рамками сеточкой к пчёлам</li>
+    <li>Открываем выход через 2–3 дня</li>
+    <li>Не тревожим семью 4–5 дней до проверки засева</li>
+  </ol>
+  <p class="lead"><b>Совет:</b> во время взятка подсадка идёт легче всего.</p></div>
+</div>
+</div></section>
+
+<section id="errors"><div class="wrap">
+<h2>Частые ошибки при подсадке</h2>
+<div class="errgrid">
+  <div class="err"><b>Подсадка сразу после снятия старой матки.</b> Семья ещё не почувствовала осиротение — матку могут убить.</div>
+  <div class="err"><b>Проверка «через пару часов».</b> Каждый визит — стресс; лучше потерпеть до контрольного осмотра.</div>
+  <div class="err"><b>Незарезанные маточники.</b> Даже один свищевой маточник сорвёт подсадку.</div>
+  <div class="err"><b>Чужие запахи.</b> Духи, табак, резкий дым — семью легко настроить против новой матки.</div>
+  <div class="err"><b>Раннее открытие клеточки.</b> Пока пчёлы не прогрызут канди сами — выпуск рано.</div>
+  <div class="err"><b>Холодная матка после дороги.</b> Без отдыха в тепле матка вяла и рискует быть отторгнутой.</div>
+</div>
+</div></section>
+
+<section id="season"><div class="wrap">
+<h2>Сезон маток</h2>
+<p class="lead">Вывод маток идёт с <b>мая по август</b>: в это время в горах стабильно тепло, нарастают трутни от проверенных семей и условия облёта лучшие.</p>
+<div class="season">
+  <div class="mth">Апрель</div><div class="mth hot">Май</div><div class="mth hot">Июнь</div><div class="mth hot">Июль</div><div class="mth hot">Август</div><div class="mth">Сентябрь</div>
+</div>
+<p class="lead"><b>Совет:</b> осенняя замена матки даёт семье сильный весенний старт — старую матку лучше менять до конца лета.</p>
+</div>
+<div class="two" style="margin-top:28px">
+  <figure><img src="images/new_akacia.jpg" alt="Цветущая белая акация" loading="lazy"><figcaption>Цветение акации в мае</figcaption></figure>
+  <figure><img src="images/new_winter.jpg" alt="Пасека зимой" loading="lazy"><figcaption>Зима — время покоя пасеки</figcaption></figure>
+</div>
+</section>
+
+<section id="gallery"><div class="wrap">
+<h2>Галерея пасеки</h2>
+<div class="gallery">
+  <img src="images/photo_06.jpg" alt="Пчелиная матка на соте" loading="lazy">
+  <img src="images/photo_07.jpg" alt="Матка на соте крупным планом" loading="lazy">
+  <img src="images/photo_05.jpg" alt="Клеточка с маткой и канди" loading="lazy">
+  <img src="images/photo_08.jpg" alt="Пчёлы на светлой сушинке" loading="lazy">
+  <img src="images/photo_09.jpg" alt="Пчеловод держит клеточку с маткой" loading="lazy">
+  <img src="images/photo_04.jpg" alt="Клеточки с матками в тепле" loading="lazy">
+  <img src="images/photo_03.jpg" alt="Плодные матки F1 в клеточках" loading="lazy">
+  <img src="images/photo_00.jpg" alt="Нуклеусы на склоне предгорий" loading="lazy">
+</div>
+<p class="lead" style="margin-top:18px;color:#7a6647;font-size:.9rem">Все фотографии — с нашей пасеки в предгорьях Адыгеи.</p>
+<div class="gallery">
+  <img src="images/new_queen.jpg" alt="Пчеломатка крупным планом" loading="lazy">
+  <img src="images/new_honey.jpg" alt="Банки с мёдом разных оттенков" loading="lazy">
+</div>
+<p class="lead" style="margin-top:14px;color:#7a6647;font-size:.9rem">Часть снимков — иллюстрации-примеры: со временем замените их настоящими фотографиями пасеки.</p>
+
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Вопросы и ответы</h2>
+<details><summary>От каких маток вы делаете прививку?</summary><p>Прививочный материал — личинки от ИО-маток (инструментально осеменённых) и островных маток, приобретённых у проверенных матководов. Это основа чистоты линии.</p></details>
+<details><summary>Что такое матка F1?</summary><p>Первое поколение от скрещивания двух пород — например, Карника × Карпатка × Бакфаст или Итальянка (Курдский кардован × Лигустика). Объединяет силу обеих пород и ровный характер.</p></details>
+<details><summary>Как перевозить матку?</summary><p>В маточной клеточке с канди и свитой, в тени при 15–30 °C, без тряски. После дороги — 2–3 часа покоя, затем подсадка.</p></details>
+<details><summary>Как подсадить матку?</summary><p>Снять старую, дать семье осиротеть, срезать свищевые маточники, поставить клеточку на 2–3 дня и открыть выход. Полные шаги — в разделе «Подсадка».</p></details>
+<details><summary>Когда лучше менять матку?</summary><p>Пчеловоды обычно меняют матку раз в 1–2 года. Осенняя замена даёт семье сильный старт весной.</p></details>
+<details><summary>Чем горный облёт лучше?</summary><p>В предгорьях Адыгеи свежий воздух, естественные ориентиры, а трутни — только от проверенных семей. Облёт проходит спокойно и надёжно.</p></details>
+</div></section>
+
+<footer id="contacts"><div class="wrap">
+  <h2 style="color:#ffd97a">Связаться с пасекой</h2>
+  <a class="phone" href="tel:+79891417960">8 (989) 141-79-60</a>
+  <p>Telegram / WhatsApp: тот же номер · +7 989 141-79-60</p>
+  <p class="place">Горная пасека Сергея · предгорья Адыгеи, ст. Курджипская</p>
+</div></footer>
+
+</body>
+</html>
